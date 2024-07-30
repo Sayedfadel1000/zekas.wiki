@@ -1,8 +1,6 @@
 
 ![British_Airways 2](https://github.com/user-attachments/assets/22af6d0b-ad38-45a8-8c57-06d608e653d7)
 # British Airways# 
-[British Airways flights](https://images.app.goo.gl/3wQptz7Akttf34H58)
-
 [British Airways](https://www.flyin.com/airlines/British-Airways.en.html) (BA), the United Kingdom's flag carrier, stands as one of the world's most prestigious and enduring airlines. Founded in 1974, BA has a rich history of innovation, luxury, and service excellence that has made it a beloved brand in the aviation industry. This article delves into the journey of British Airways, its contributions to the aviation sector, and what sets it apart in the competitive world of air travel.
 
 ## A Brief History
